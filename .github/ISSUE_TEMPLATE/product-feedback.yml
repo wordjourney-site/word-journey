@@ -1,0 +1,15 @@
+name: Product feedback
+description: Public-safe feedback for Word Journey
+title: "[Feedback]: "
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include private personal reflections, credentials, payment data, or sensitive logs.
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: What should we improve or clarify?
+    validations:
+      required: true
