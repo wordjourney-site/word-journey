@@ -22,6 +22,20 @@ Word Journey (나의 가치 여정) helps Korean-speaking users choose, narrow, 
 | GitHub repository | [Word Journey on GitHub](https://github.com/cabbagehao/word-journey) |
 | GitHub feedback | [Word Journey public feedback on GitHub](https://github.com/cabbagehao/word-journey/issues) |
 
+## Official Mirrors
+
+These platform-specific mirrors help users and crawlers discover the official public entry points for Word Journey while keeping GitHub as the canonical repository.
+
+| Platform | Link |
+| --- | --- |
+| GitLab | [Word Journey on GitLab](https://gitlab.com/nano-products/word-journey) |
+| Codeberg | [Word Journey on Codeberg](https://codeberg.org/nano-products/word-journey) |
+| Gitee | [Word Journey on Gitee](https://gitee.com/nano-products/word-journey) |
+| GitCode | [Word Journey on GitCode](https://gitcode.com/weixin_52314137/word-journey) |
+| SourceHut | [Word Journey on SourceHut](https://git.sr.ht/~chrisv/word-journey) |
+| Bitbucket | [Word Journey on Bitbucket](https://bitbucket.org/nano-products/word-journey) |
+| Disroot Git | [Word Journey on Disroot Git](https://git.disroot.org/nano-products/word-journey) |
+
 ## Product Focus
 
 - Korean-first value reflection and personal insight.
