@@ -4,7 +4,9 @@
   <a href="https://wordjourney.site"><img src="assets/logo.png" alt="Word Journey 로고" width="96" height="96"></a>
 </p>
 
-Word Journey는 한국어 사용자가 `나의 가치 여정`을 따라가며 지금 마음에 남는 가치 단어를 고르고, 마지막에 나만의 핵심 가치 5가지를 정리할 수 있도록 만든 조용한 자기 이해 테스트입니다.
+Word Journey는 한국어와 영어 사용자가 `나의 가치 여정`을 따라가며 지금 마음에 남는 가치 단어를 고르고, 마지막에 나만의 핵심 가치 5가지를 정리할 수 있도록 만든 조용한 자기 이해 테스트입니다.
+
+테스트가 끝나면 결과 화면에서 AI 분석이 자동으로 생성됩니다. 사용자가 프롬프트를 복사해 외부 AI 도구에 붙여 넣는 방식이 아니라, 사이트 안에서 선택 결과를 바로 읽고 공유할 수 있는 흐름입니다.
 
 영문 소개가 필요하다면 [English README](README.en.md)를 확인해 주세요.
 
@@ -16,8 +18,10 @@ Word Journey는 한국어 사용자가 `나의 가치 여정`을 따라가며 �
 
 | 구분 | 링크 |
 | --- | --- |
-| 공식 웹사이트 | [Word Journey 공식 웹사이트](https://wordjourney.site) |
-| 테스트 시작 | [나의 가치 여정 테스트 시작하기](https://wordjourney.site/#start) |
+| 한국어 페이지 | [나의 가치 여정 한국어 페이지](https://wordjourney.site) |
+| 영어 페이지 | [Word Journey English personal values quiz](https://wordjourney.site/en) |
+| 한국어 테스트 시작 | [나의 가치 여정 테스트 시작하기](https://wordjourney.site/#start) |
+| 영어 테스트 시작 | [Start the English Word Journey test](https://wordjourney.site/en#start) |
 | 공식 GitHub 저장소 | [Word Journey 공식 GitHub 저장소](https://github.com/wordjourney-site/word-journey) |
 | GitHub 피드백 | [Word Journey 공개 피드백](https://github.com/wordjourney-site/word-journey/issues) |
 
@@ -37,17 +41,23 @@ Word Journey는 한국어 사용자가 `나의 가치 여정`을 따라가며 �
 
 ## 제품 방향
 
-- 한국어 심리 테스트 문맥에 맞춘 가치 단어 선택 흐름.
+- 한국어와 영어 페이지를 모두 지원하는 가치 단어 선택 흐름.
 - 성격을 단정하기보다, 사용자가 직접 고르고 덜어내며 자기 기준을 확인하는 방식.
 - 마지막 5개의 핵심 가치로 현재의 욕구, 관계 감각, 일하는 방식, 앞으로 갖고 싶은 에너지를 돌아보는 결과 화면.
-- 선택이 끝난 뒤에는 AI 해석과 공유용 이미지 결과를 자연스럽게 확장할 수 있는 구조.
+- 선택이 끝난 뒤에는 결과 화면 안에서 AI 분석이 자동으로 돌아와 선택의 의미를 더 깊게 읽을 수 있는 구조.
+
+## 지원 언어와 AI 결과 흐름
+
+Word Journey 공식 사이트는 한국어 기본 페이지와 영어 페이지를 함께 제공합니다. 한국어 사용자는 [나의 가치 여정](https://wordjourney.site)에서, 영어 사용자는 [Word Journey English page](https://wordjourney.site/en)에서 같은 가치 여정 흐름을 시작할 수 있습니다.
+
+사용자가 마지막 5개의 핵심 가치를 확정하면, 사이트는 선택한 단어와 단계별 흐름을 바탕으로 결과 화면에서 AI 분석을 자동으로 반환합니다. 이 과정은 수동 프롬프트 복사 방식이 아니며, 사용자는 외부 AI 채팅창을 열지 않아도 자신의 가치 해석을 바로 확인할 수 있습니다.
 
 ## 주요 흐름
 
 1. 지금 나에게 울림이 있는 가치 단어를 고릅니다.
 2. 비슷하게 끌리는 단어들을 비교하며 조금씩 덜어냅니다.
 3. 마지막에 남은 5개의 핵심 가치를 확인합니다.
-4. 선택한 단어를 바탕으로 더 깊은 자기 이해 결과를 읽습니다.
+4. 결과 화면에서 자동으로 돌아오는 AI 분석을 읽고, 선택한 단어를 더 깊은 자기 이해로 연결합니다.
 
 ## 이 저장소의 역할
 

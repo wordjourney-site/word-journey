@@ -4,7 +4,9 @@
   <a href="https://wordjourney.site"><img src="assets/logo.png" alt="Word Journey logo" width="96" height="96"></a>
 </p>
 
-Word Journey is the public product hub for `나의 가치 여정`, a Korean value-reflection test that helps users choose, narrow, and reflect on value words until five core values remain.
+Word Journey is the public product hub for `나의 가치 여정`, a Korean and English value-reflection test that helps users choose, narrow, and reflect on value words until five core values remain.
+
+After the journey is complete, AI analysis is returned automatically inside the result screen. Users do not need to copy a prompt into ChatGPT or another external AI tool to receive their interpretation.
 
 For the main Korean introduction, see [README.md](README.md).
 
@@ -16,8 +18,10 @@ For the main Korean introduction, see [README.md](README.md).
 
 | Resource | Link |
 | --- | --- |
-| Official website | [Word Journey official website](https://wordjourney.site) |
-| Featured product entry | [나의 가치 여정 value journey test](https://wordjourney.site/#start) |
+| Korean page | [나의 가치 여정 Korean value journey](https://wordjourney.site) |
+| English page | [Word Journey English personal values quiz](https://wordjourney.site/en) |
+| Korean test start | [Start 나의 가치 여정 in Korean](https://wordjourney.site/#start) |
+| English test start | [Start Word Journey in English](https://wordjourney.site/en#start) |
 | Primary GitHub repository | [Word Journey canonical GitHub repository](https://github.com/wordjourney-site/word-journey) |
 | GitHub feedback | [Word Journey public feedback on GitHub](https://github.com/wordjourney-site/word-journey/issues) |
 
@@ -37,17 +41,23 @@ These platform-specific mirrors help users and crawlers discover the official pu
 
 ## Product Focus
 
-- Korean-first value reflection and personal insight.
+- Korean and English value reflection with the same calm product flow.
 - Step-by-step value word selection instead of a noisy personality quiz.
 - Final five core values that users can review, copy, discuss, and share.
-- Optional AI interpretation and share-image results after the value journey is complete.
+- Automatic in-site AI interpretation and share-image results after the value journey is complete.
+
+## Languages And AI Result Flow
+
+The official website supports Korean at [wordjourney.site](https://wordjourney.site) and English at [wordjourney.site/en](https://wordjourney.site/en). Both pages lead users through the same value-word journey with language-specific copy.
+
+When a user confirms the final five core values, Word Journey sends the selected words and journey context into the server-side AI result flow and returns the interpretation directly on the result screen. The experience is not a manual prompt-copy workflow; users can read, copy, or share the generated result after it appears in the site.
 
 ## Main Workflows
 
 1. Choose value words that feel meaningful right now.
 2. Narrow the selection through quiet trade-off steps.
 3. Review the final five core values as a personal snapshot.
-4. Read optional AI-assisted interpretation based on the selected words.
+4. Read the automatically returned AI interpretation based on the selected words.
 
 ## Repository Boundary
 
