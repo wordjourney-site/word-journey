@@ -1,29 +1,40 @@
 # Word Journey
 
 <p align="center">
-  <a href="https://wordjourney.site"><img src="assets/logo.png" alt="Word Journey logo" width="96" height="96"></a>
+  <a href="https://wordjourney.site/en"><img src="assets/logo.png" alt="Word Journey logo" width="96" height="96"></a>
 </p>
+
+[한국어](README.md) | English | [简体中文](README.zh-CN.md)
+
+This is an English translation. If it differs from the Korean README, the Korean version is authoritative.
 
 Word Journey is the public product hub for `나의 가치 여정`, a Korean and English value-reflection test that helps users choose, narrow, and reflect on value words until five core values remain.
 
 After the journey is complete, AI analysis is returned automatically inside the result screen. Users do not need to copy a prompt into ChatGPT or another external AI tool to receive their interpretation.
 
-For the main Korean introduction, see [README.md](README.md).
-
 ## Product Preview
 
 ![Word Journey homepage showing the Korean value journey test](assets/screenshots/homepage.png)
 
-## Official Links
+## Official Site Features
 
-| Resource | Link |
-| --- | --- |
-| Korean page | [나의 가치 여정 Korean value journey](https://wordjourney.site) |
-| English page | [Word Journey English personal values quiz](https://wordjourney.site/en) |
-| Korean test start | [Start 나의 가치 여정 in Korean](https://wordjourney.site/#start) |
-| English test start | [Start Word Journey in English](https://wordjourney.site/en#start) |
-| Primary GitHub repository | [Word Journey canonical GitHub repository](https://github.com/wordjourney-site/word-journey) |
-| GitHub feedback | [Word Journey public feedback on GitHub](https://github.com/wordjourney-site/word-journey/issues) |
+- [Word Journey English personal values quiz](https://wordjourney.site/en): Choose, compare, and narrow value words until five core values remain.
+- [Word Journey English test start](https://wordjourney.site/en#start): Jump directly into the English value-word selection flow.
+- [Korean 나의 가치 여정 self-understanding test](https://wordjourney.site): Open the Korean canonical product page.
+- [Korean 나의 가치 여정 test start](https://wordjourney.site/#start): Start the Korean value journey from the first step.
+
+## Changelog
+
+- 2026-07: Made the Korean README authoritative and added English and Simplified Chinese translations.
+- 2026-07: Documented the automatic in-site AI analysis flow returned on the result screen.
+- 2026-07: Reworked official site links so feature anchors match the target page language and topic.
+
+## Repository Links
+
+- Primary GitHub repository: [Word Journey canonical GitHub repository](https://github.com/wordjourney-site/word-journey)
+- GitHub feedback: [Word Journey public feedback on GitHub](https://github.com/wordjourney-site/word-journey/issues)
+- Support guide: [SUPPORT.md](SUPPORT.md)
+- Security guide: [SECURITY.md](SECURITY.md)
 
 ## Official Mirrors
 
@@ -48,7 +59,7 @@ These platform-specific mirrors help users and crawlers discover the official pu
 
 ## Languages And AI Result Flow
 
-The official website supports Korean at [wordjourney.site](https://wordjourney.site) and English at [wordjourney.site/en](https://wordjourney.site/en). Both pages lead users through the same value-word journey with language-specific copy.
+The official website supports Korean at [나의 가치 여정 Korean personal values quiz](https://wordjourney.site) and English at [Word Journey English personal values quiz](https://wordjourney.site/en). Both pages lead users through the same value-word journey with language-specific copy.
 
 When a user confirms the final five core values, Word Journey sends the selected words and journey context into the server-side AI result flow and returns the interpretation directly on the result screen. The experience is not a manual prompt-copy workflow; users can read, copy, or share the generated result after it appears in the site.
 
